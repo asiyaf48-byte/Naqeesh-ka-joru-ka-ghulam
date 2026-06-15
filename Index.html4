@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Lakish ❤️</title>
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#ffd6e7,#ffeef5);
+    font-family:Arial,sans-serif;
+    overflow:hidden;
+}
+.container{
+    text-align:center;
+}
+.envelope{
+    width:240px;
+    height:150px;
+    background:#ff7aa2;
+    position:relative;
+    cursor:pointer;
+    margin:auto;
+    border-radius:0 0 10px 10px;
+    transition:transform .4s;
+}
+.envelope:hover{
+    transform:scale(1.03);
+}
+.flap{
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:0;
+    border-left:120px solid transparent;
+    border-right:120px solid transparent;
+    border-top:85px solid #ff4f87;
+    transform-origin:top;
+    transition:transform .8s;
+    z-index:3;
+}
+.letter{
+    position:absolute;
+    left:10px;
+    top:15px;
+    width:220px;
+    height:130px;
+    background:white;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:15px;
+    box-sizing:border-box;
+    transform:translateY(0);
+    transition:transform .8s;
+    z-index:1;
+    font-size:18px;
+    font-weight:bold;
+    color:#ff2d75;
+}
+.open .flap{
+    transform:rotateX(180deg);
+}
+.open .letter{
+    transform:translateY(-120px);
+}
+h2{
+    color:#d81b60;
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h2>💌 From Ros to Lakish 💌</h2>
+    <div class="envelope" id="env">
+        <div class="flap"></div>
+        <div class="letter">
+            Lakish ❤️<br><br>
+            I will be your<br>
+            <b>joru ka ghulam</b> 😂💕
+        </div>
+    </div>
+    <p>Click the envelope ✨</p>
+</div>
+<script>
+const env = document.getElementById("env");
+env.addEventListener("click", () => {
+    env.classList.toggle("open");
+});
+</script>
+</body>
+</html>
